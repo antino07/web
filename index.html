@@ -583,6 +583,7 @@
                 <p class="text-gray-300 text-sm sm:text-base max-w-2xl mx-auto">High performance PvP texture packs and practice maps ready for immediate download.</p>
             </div>
 
+            <div class="app-card p-5 space-y-3"><p class="text-xs text-emerald-400 font-bold tracking-widest">SOKMC.COM • FREE RESOURCE HUB</p><h3 class="text-xl font-bold text-white">Vanilla Collection — 7 animated packs</h3><p class="text-sm text-gray-300">Explore the collection, download freely, and follow our channel for new pack releases.</p><div class="flex flex-wrap gap-3"><button class="btn-primary px-4 py-3 text-xs" onclick="openPreviewModal('Vanilla Collection','kbez_neon_showcase.mp4')">Watch collection showcase</button><a class="border border-white/20 rounded-lg px-4 py-3 text-xs" href="https://t.me/sokb_07" target="_blank" rel="noopener noreferrer">Follow pack updates</a></div><p class="text-xs text-gray-400">Third-party packs belong to their respective creators. For credit corrections or removal requests, <a class="underline" href="https://t.me/sokb07">contact us</a>.</p></div>
             <!-- Sorting Bar -->
             <div class="flex flex-col sm:flex-row justify-between items-center bg-black/40 p-4 rounded-xl border border-white/10 gap-4">
                 <div class="flex items-center gap-2">
@@ -798,6 +799,7 @@
         </div>
     </div>
 
+    <div id="packExtras" class="fixed inset-0 z-[65] hidden bg-black/80 p-4 flex items-center justify-center" onclick="if(event.target===this)closePackExtras()"><div class="app-card w-full max-w-lg max-h-[85vh] overflow-y-auto p-5 space-y-4" role="dialog" aria-modal="true" aria-labelledby="extrasTitle"><div class="flex justify-between items-center"><h3 id="extrasTitle" class="font-bold text-mcGold"></h3><button onclick="closePackExtras()" aria-label="Close" class="text-xl">×</button></div><p class="text-xs text-gray-300">Your download link works independently of these optional recommendations.</p><h4 class="font-bold">Related free packs</h4><div id="extrasRelated" class="space-y-2 text-sm"></div><h4 class="font-bold">Optional shop picks</h4><div id="extrasPicks" class="grid gap-2 text-sm"></div><button onclick="closePackExtras()" class="btn-primary w-full py-3 text-xs">Continue browsing</button></div></div>
     <!-- PACK PREVIEW MODAL -->
     <div id="packPreviewModal" class="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/90 hidden backdrop-blur-sm">
         <div class="app-card w-full max-w-4xl p-4 sm:p-6 relative rounded-2xl flex flex-col">
@@ -806,7 +808,7 @@
                 <button onclick="closePreviewModal()" class="text-gray-400 hover:text-white text-2xl p-1"><i class="fas fa-times"></i></button>
             </div>
             
-            <div class="w-full aspect-video bg-black rounded-xl overflow-hidden flex items-center justify-center relative">
+            <div class="w-full h-[65vh] bg-black rounded-xl overflow-hidden flex items-center justify-center relative">
                 <div id="previewModalContent" class="w-full h-full"></div>
             </div>
         </div>
@@ -1004,6 +1006,14 @@
             { id: 'cape-6', title: 'Purple Heart Cape Code', price: 9.99, origPrice: 12.99, discount: '-67% OFF', stock: 5, boughtCount: 10, rating: '4.9/5 (340)', badge: null, image: 'Purple.png', fallback: 'https://placehold.co/300x180/111827/f59e0b?text=Copper+Cape', features: ['Java & Bedrock Redeem'] }
         ],
         misc: [
+            // --- VANILLA COLLECTION ---
+            {"id": "vn-1", "title": "Vanilla Azure", "size": "205 KB", "file": "Vanilla Azure.zip", "features": ["PvP Pack", "Specialized Weapon", "Java Edition"], "creator": "", "image": "vnazure.jpg", "preview": "kbez_neon_showcase.mp4", "collection": "Vanilla"},
+            {"id": "vn-2", "title": "Vanilla Blackflame", "size": "376 KB", "file": "Vanilla Blackflame.zip", "features": ["PvP Pack", "Specialized Weapon", "Java Edition"], "creator": "", "image": "vnblackflame.jpg", "preview": "kbez_neon_showcase.mp4", "collection": "Vanilla"},
+            {"id": "vn-3", "title": "Vanilla Bloodflame", "size": "358 KB", "file": "Vanilla Bloodflame.zip", "features": ["PvP Pack", "Specialized Weapon", "Java Edition"], "creator": "Tibo", "image": "vnbloodflame.jpg", "preview": "kbez_neon_showcase.mp4", "collection": "Vanilla"},
+            {"id": "vn-4", "title": "Vanilla Ruby", "size": "232 KB", "file": "Vanilla Ruby.zip", "features": ["PvP Pack", "Specialized Weapon", "Java Edition"], "creator": "", "image": "vnruby.jpg", "preview": "kbez_neon_showcase.mp4", "collection": "Vanilla"},
+            {"id": "vn-5", "title": "Vanilla Sculk", "size": "427 KB", "file": "Vanilla Sculk.zip", "features": ["PvP Pack", "Specialized Weapon", "Java Edition"], "creator": "", "image": "vnsculk.jpg", "preview": "kbez_neon_showcase.mp4", "collection": "Vanilla"},
+            {"id": "vn-6", "title": "Vanilla Storm", "size": "427 KB", "file": "Vanilla Storm.zip", "features": ["PvP Pack", "Specialized Weapon", "Java Edition"], "creator": "", "image": "vnstorm.jpg", "preview": "kbez_neon_showcase.mp4", "collection": "Vanilla"},
+            {"id": "vn-7", "title": "Vanilla Violet", "size": "264 KB", "file": "Vanilla Violet.zip", "features": ["PvP Pack", "Specialized Weapon", "Java Edition"], "creator": "", "image": "vnviolet.jpg", "preview": "kbez_neon_showcase.mp4", "collection": "Vanilla"},
             // --- FREE / OTHER PACKS ---
             { id: 'm-1', title: "Kbez PVP PACK 16x", size: '6.1 MB', file: 'Kbez PVP Pack 16x.zip', boughtCount: 100, features: ['FPS Boost', 'Optimized PvP'], preview: '' },
             { id: 'm-2', title: "Kbez Mace PVP Pack 16x", size: '7.1 MB', file: 'Kbez MacePVP Pack 16x .zip', boughtCount: 100, features: ['Mace Textures', 'High FPS'], preview: '' },
@@ -1012,7 +1022,7 @@
             { id: 'm-5', title: "TheoBald's 1.3 Practice Map", size: '16.2 MB', file: 'Theobalds PVP Practice 1.3.zip', boughtCount: 1020, features: ['PvP World', 'Java Edition'], preview: '' },
             { id: 'm-6', title: "MinecraftMCPE Android App (APK)", size: '25.0 MB', file: 'https://www.goldeniq.xyz/MinecraftApk', boughtCount: 1500, features: ['Android Only', 'Easy Install'], isExternal: true, image: 'andriod.jpg', preview: '' },
             { id: 'm-7', title: "OhmyChocolatexzz Pack", size: '3.6 MB', file: 'OhmyChococlatexzz!.zip', boughtCount: 2, features: ['OhmyChocolate Pack', 'Specialized Weapon', 'Java Edition'], isExternal: true, image: 'Ohmycho.png', preview: '' },
-            { id: 'm-8', title: "Vanilla Bloodflame (Tibo)", size: '378 KB', file: 'Vanilla Bloodflame.zip', boughtCount: 2, features: ['Tibo Pack', 'PvP Pack', 'Specialized Weapon', 'Java Edition'], isExternal: true, image: 'tibo.png', preview: '' },
+
             { id: 'm-9', title: "NeverHyebn Pink Pack", size: '195 KB', file: 'NeverHyebn Pink Pack.zip', boughtCount: 10, features: ['Made by NeverHyebn', 'PvP Pack', 'Specialized Weapon', 'Java Edition'], isExternal: true, image: 'NverPink.jpg', preview: '' },
             { id: 'm-10', title: "NeverHyebn Green Pack", size: '143 KB', file: 'NeverHyebn Green Pack.zip', boughtCount: 15, features: ['Made by NeverHyebn', 'PvP Pack', 'Specialized Weapon', 'Java Edition'], isExternal: true, image: 'NvrGreen.jpg', preview: '' },
             { id: 'm-11', title: "NeverHyebn Cyan Blue Pack", size: '191 KB', file: 'NeverHyebn Cyan Blue Pack.zip', boughtCount: 5, features: ['Made by NeverHyebn', 'PvP Pack', 'Specialized Weapon', 'Java Edition'], isExternal: true, image: 'NvrCyan.jpg', preview: '' },
@@ -1053,16 +1063,100 @@
             { id: 'm-fz-5', title: "ForzaTzy Blood Orange", size: '2.4 MB', file: 'TXN Grey Glitch V2 Pack.zip', boughtCount: 1, features: ['Made by ForzaTzy', 'PvP Pack', 'Specialized Weapon', 'Java Edition'], isExternal: true, image: 'fzorange.jpg', price: 1.00, botCommand: 'FZ_ORANGE', preview: '' },
             { id: 'm-fz-6', title: "ForzaTzy Blood Sculk Cyan", size: '2.1 MB', file: 'TXN Kryptonite Pack.zip', boughtCount: 1, features: ['Made by ForzaTzy', 'PvP Pack', 'Specialized Weapon', 'Java Edition'], isExternal: true, image: 'fzsculk.jpg', price: 1.00, botCommand: 'FZ_SCULK', preview: '' },
             { id: 'm-fz-7', title: "ForzaTzy Blood White ", size: '2.1 MB', file: 'TXN Orange Pack.zip', boughtCount: 1, features: ['TXN Pack', 'PvP Pack', 'Specialized Weapon', 'Java Edition'], isExternal: true, image: 'fzwhite.jpg', price: 1.00, botCommand: 'FZ_WHITE', preview: '' },
+
+              // --- Vaniila  PACKS FREE  ---
+            { id: 'm-13', title: "Yamii Secret Pack", size: '4.7 MB', file: 'Yamii Secret Pack.zip', boughtCount: 1, features: ['Made by Yamii', 'PvP Pack', 'Specialized Weapon', 'Java Edition'], isExternal: true, image: 'yamii.jpg', preview: '' },
+            { id: 'm-14', title: "IQspearcomboflame", size: '3.6 MB', file: '§d§l ! IQspearcomboflame.zip', boughtCount: 1, features: ['IQ PACK', 'PvP Pack', 'Specialized Weapon', 'Java Edition'], isExternal: true, image: 'IQ.jpg', preview: '' },
+            { id: 'm-15', title: "Kop sliver pack v1", size: '2.4 MB', file: 'Kop sliver pack v1.zip', boughtCount: 1, features: ['Made by Kop', 'PvP Pack', 'Specialized Weapon', 'Java Edition'], isExternal: true, image: 'kop.jpg', preview: '' },
+            { id: 'm-16', title: "ZooAzure Ultra", size: '1.2 MB', file: 'ZooAzure ultra .zip', boughtCount: 1, features: ['Made by Zyy', 'PvP Pack', 'Specialized Weapon', 'Java Edition'], isExternal: true, image: 'zoo.jpg', preview: '' },
+            { id: 'm-17', title: "PigWhite Pack", size: '1.2 MB', file: 'PigWhite.zip', boughtCount: 1, features: ['Made by PigWhite', 'PvP Pack', 'Specialized Weapon', 'Java Edition'], isExternal: true, image: 'pig.jpg', preview: 'merpack.mp4' },
+            { id: 'm-18', title: "CowSugar Pack", size: '6.5 MB', file: 'CowSugar.zip', boughtCount: 1, features: ['CowSugar Pack', 'PvP Pack', 'Small Item', 'Java Edition'], isExternal: true, image: 'cow.jpg', preview: '' },
+            
         ]
     };
 
     let cart = [];
 
+    function renderPackCard(m) { return `
+            <div class="app-card p-6 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        ${m.price ? 
+                            `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-mcGold/20 text-mcGold flex items-center gap-1"><i class="fas fa-tag text-[8px]"></i> $${m.price.toFixed(2)}</span>` 
+                            : 
+                            `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-blue-500/20 text-blue-400 flex items-center gap-1"><i class="fas fa-save text-[8px]"></i> ${m.size}</span>`
+                        }
+                    </div>
+                    
+                    <div class="w-full h-36 bg-black rounded-xl mb-4 flex items-center justify-center border border-white/5 overflow-hidden relative group">
+                        ${m.image ? `<img src="${m.image}" alt="${m.title}" class="h-full object-contain" onerror="this.src='https://placehold.co/300x180/111827/f59e0b?text=App+Image'">` : `<i class="fas fa-file-archive text-amber-500 text-4xl"></i>`}
+                        
+                        ${m.preview ? `
+                            <div class="absolute inset-0 bg-black/40 flex items-center justify-center md:opacity-0 md:group-hover:opacity-100 transition-opacity cursor-pointer" onclick="previewPack('${m.id}')">
+                                <div class="bg-white text-black rounded-full w-12 h-12 flex items-center justify-center shadow-lg">
+                                    <i class="fas fa-play ml-1 text-lg"></i>
+                                </div>
+                            </div>
+                        ` : ''}
+                    </div>
+
+                    <h3 class="font-bold text-sm text-white mb-3">${m.title}</h3>
+                    ${!m.price ? `<p class="text-xs text-emerald-400 mb-2">FREE · <span data-download-count="${m.id}">${localCount(m.id)}</span> download clicks on this device</p>` : ''}
+                    <p class="text-xs text-gray-400 mb-3">Creator: ${m.creator || (m.features || []).find(f => /^Made by /i.test(f))?.replace(/^Made by /i, '') || 'Not yet verified'}</p>
+                    <ul class="space-y-2 mb-6 text-xs text-gray-300">
+                        ${m.features ? m.features.map(f => `<li><i class="fas fa-check-circle text-emerald-400 mr-1"></i> ${f}</li>`).join('') : ''}
+                    </ul>
+                </div>
+                
+                <div class="flex flex-col gap-2">
+                    ${m.price ? 
+                        `<button onclick="purchasePack('${m.id}')" class="btn-primary w-full py-3 text-xs flex items-center justify-center gap-2">
+                            <i class="fab fa-telegram"></i> ${t('buyNow')} - $${m.price.toFixed(2)}
+                        </button>` 
+                        : 
+                        `<a href="${m.file}" ${/^https?:/i.test(m.file) ? 'target="_blank" rel="noopener noreferrer"' : 'download'} data-pack-download="${m.id}" class="btn-primary w-full py-3 text-xs text-center flex items-center justify-center gap-2">
+                            <i class="fas fa-download"></i> ${m.isExternal ? t('download') : t('downloadPack')}
+                        </a>`
+                    }
+                    ${m.preview ? 
+                        `<button onclick="previewPack('${m.id}')" class="w-full py-2.5 text-xs font-bold rounded-xl border border-gray-500 text-gray-300 hover:bg-white/10 transition flex items-center justify-center gap-2">
+                            <i class="fas fa-eye"></i> ${t('preview')}
+                        </button>` 
+                        : ''
+                    }
+                    ${!m.price ? `<button onclick="showPackExtras('${m.id}')" class="text-xs text-gray-300 underline py-2">Related packs & optional shop picks</button>` : ''}
+                </div>
+            </div>
+        `; }
+    function localCount(id) { try { return Number(localStorage.getItem('sokmc-click-'+id)) || 0; } catch { return 0; } }
+    function previewPack(id) { const m=productsData.misc.find(x=>x.id===id); if(m?.preview) openPreviewModal(m.title,m.preview); }
+    function purchasePack(id) { const m=productsData.misc.find(x=>x.id===id); if(m?.price) buyPackTelegram(m.title,m.price,m.botCommand||''); }
+    function showPackExtras(id) {
+        const m=productsData.misc.find(x=>x.id===id); if(!m) return;
+        const related=productsData.misc.filter(x=>x.id!==id && !x.price && /\.zip$/i.test(x.file)).sort((a,b)=>Number(b.collection && b.collection===m.collection)-Number(a.collection && a.collection===m.collection)).slice(0,3);
+        const picks=[productsData.accounts,productsData.capes].map(list=>list.filter(x=>x.stock>0).sort((a,b)=>a.price-b.price)[0]).filter(Boolean);
+        document.getElementById('extrasTitle').textContent=m.title;
+        document.getElementById('extrasRelated').innerHTML=related.map(x=>`<div class="border border-white/10 rounded-lg p-3 flex justify-between gap-2 items-center"><span>${x.title}</span><a class="text-emerald-400 underline" href="${x.file}" download data-pack-download="${x.id}">Download</a></div>`).join('');
+        document.getElementById('extrasPicks').innerHTML=picks.map(x=>`<button class="border border-white/10 rounded-lg p-3 text-left hover:bg-white/10" onclick="closePackExtras();switchTab('${x.id.startsWith('acc')?'accounts':'capes'}');window.scrollTo(0,0)">${x.title} · $${x.price.toFixed(2)} <span class="text-mcGold">Browse →</span></button>`).join('');
+        document.getElementById('packExtras').classList.remove('hidden');
+    }
+    function closePackExtras(){document.getElementById('packExtras').classList.add('hidden');}
+    document.addEventListener('click',e=>{
+        const a=e.target.closest('[data-pack-download]'); if(!a)return;
+        const id=a.dataset.packDownload; try {localStorage.setItem('sokmc-click-'+id,String(localCount(id)+1));} catch {}
+        document.querySelectorAll('[data-download-count="'+id+'"]').forEach(n=>n.textContent=localCount(id));
+        if(window.gtag) window.gtag('event','pack_download_click',{pack_id:id});
+        // Never intercept or delay the download.
+    });
+
+
     function setTheme(themeName) {
         const validThemes = ['modern', 'pixel', 'cyber', 'luxury'];
         if (!validThemes.includes(themeName)) return;
         playSfx('click');
+        document.documentElement.className = `dark theme-${themeName}`;
         document.body.className = `theme-${themeName} min-h-screen flex flex-col antialiased`;
+        document.body.style.removeProperty("background-color"); document.body.style.removeProperty("color");
         document.querySelectorAll('.theme-switcher-tab').forEach(button => {
             const active = button.id === `tab-${themeName}`;
             button.classList.toggle('is-active', active);
@@ -1127,54 +1221,7 @@
         const accountCards = productsData.accounts.map(p => renderCardHTML(p, 'account')).join('');
         const capeCards = productsData.capes.map(p => renderCardHTML(p, 'cape')).join('');
         
-        const miscCards = productsData.misc.map(m => `
-            <div class="app-card p-6 flex flex-col justify-between">
-                <div>
-                    <div class="flex items-center justify-between gap-2 mb-3">
-                        ${m.price ? 
-                            `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-mcGold/20 text-mcGold flex items-center gap-1"><i class="fas fa-tag text-[8px]"></i> $${m.price.toFixed(2)}</span>` 
-                            : 
-                            `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-blue-500/20 text-blue-400 flex items-center gap-1"><i class="fas fa-save text-[8px]"></i> ${m.size}</span>`
-                        }
-                    </div>
-                    
-                    <div class="w-full h-36 bg-black rounded-xl mb-4 flex items-center justify-center border border-white/5 overflow-hidden relative group">
-                        ${m.image ? `<img src="${m.image}" alt="${m.title}" class="h-full object-contain" onerror="this.src='https://placehold.co/300x180/111827/f59e0b?text=App+Image'">` : `<i class="fas fa-file-archive text-amber-500 text-4xl"></i>`}
-                        
-                        ${m.preview ? `
-                            <div class="absolute inset-0 bg-black/40 flex items-center justify-center md:opacity-0 md:group-hover:opacity-100 transition-opacity cursor-pointer" onclick="openPreviewModal('${m.title}', '${m.preview}')">
-                                <div class="bg-white text-black rounded-full w-12 h-12 flex items-center justify-center shadow-lg">
-                                    <i class="fas fa-play ml-1 text-lg"></i>
-                                </div>
-                            </div>
-                        ` : ''}
-                    </div>
-
-                    <h3 class="font-bold text-sm text-white mb-3">${m.title}</h3>
-                    <ul class="space-y-2 mb-6 text-xs text-gray-300">
-                        ${m.features ? m.features.map(f => `<li><i class="fas fa-check-circle text-emerald-400 mr-1"></i> ${f}</li>`).join('') : ''}
-                    </ul>
-                </div>
-                
-                <div class="flex flex-col gap-2">
-                    ${m.price ? 
-                        `<button onclick="buyPackTelegram('${m.title}', ${m.price}, '${m.botCommand || ''}')" class="btn-primary w-full py-3 text-xs flex items-center justify-center gap-2">
-                            <i class="fab fa-telegram"></i> ${t('buyNow')} - $${m.price.toFixed(2)}
-                        </button>` 
-                        : 
-                        `<a href="${m.file}" ${m.isExternal ? 'target="_blank" rel="noopener noreferrer"' : 'download'} class="btn-primary w-full py-3 text-xs text-center flex items-center justify-center gap-2">
-                            <i class="fas fa-download"></i> ${m.isExternal ? t('download') : t('downloadPack')}
-                        </a>`
-                    }
-                    ${m.preview ? 
-                        `<button onclick="openPreviewModal('${m.title}', '${m.preview}')" class="w-full py-2.5 text-xs font-bold rounded-xl border border-gray-500 text-gray-300 hover:bg-white/10 transition flex items-center justify-center gap-2">
-                            <i class="fas fa-eye"></i> ${t('preview')}
-                        </button>` 
-                        : ''
-                    }
-                </div>
-            </div>
-        `).join('');
+        const miscCards = productsData.misc.map(renderPackCard).join('');
         
         document.getElementById('allGrid').innerHTML = accountCards + capeCards + miscCards;
     }
@@ -1184,54 +1231,7 @@
         document.getElementById('accountsGrid').innerHTML = productsData.accounts.map(p => renderCardHTML(p, 'account')).join('');
         document.getElementById('capesGrid').innerHTML = productsData.capes.map(p => renderCardHTML(p, 'cape')).join('');
         
-        document.getElementById('miscGrid').innerHTML = productsData.misc.map(m => `
-            <div class="app-card p-6 flex flex-col justify-between">
-                <div>
-                    <div class="flex items-center justify-between gap-2 mb-3">
-                        ${m.price ? 
-                            `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-mcGold/20 text-mcGold flex items-center gap-1"><i class="fas fa-tag text-[8px]"></i> $${m.price.toFixed(2)}</span>` 
-                            : 
-                            `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-blue-500/20 text-blue-400 flex items-center gap-1"><i class="fas fa-save text-[8px]"></i> ${m.size}</span>`
-                        }
-                    </div>
-                    
-                    <div class="w-full h-36 bg-black rounded-xl mb-4 flex items-center justify-center border border-white/5 overflow-hidden relative group">
-                        ${m.image ? `<img src="${m.image}" alt="${m.title}" class="h-full object-contain" onerror="this.src='https://placehold.co/300x180/111827/f59e0b?text=App+Image'">` : `<i class="fas fa-file-archive text-amber-500 text-4xl"></i>`}
-                        
-                        ${m.preview ? `
-                            <div class="absolute inset-0 bg-black/40 flex items-center justify-center md:opacity-0 md:group-hover:opacity-100 transition-opacity cursor-pointer" onclick="openPreviewModal('${m.title}', '${m.preview}')">
-                                <div class="bg-white text-black rounded-full w-12 h-12 flex items-center justify-center shadow-lg">
-                                    <i class="fas fa-play ml-1 text-lg"></i>
-                                </div>
-                            </div>
-                        ` : ''}
-                    </div>
-
-                    <h3 class="font-bold text-sm text-white mb-3">${m.title}</h3>
-                    <ul class="space-y-2 mb-6 text-xs text-gray-300">
-                        ${m.features ? m.features.map(f => `<li><i class="fas fa-check-circle text-emerald-400 mr-1"></i> ${f}</li>`).join('') : ''}
-                    </ul>
-                </div>
-                
-                <div class="flex flex-col gap-2">
-                    ${m.price ? 
-                        `<button onclick="buyPackTelegram('${m.title}', ${m.price}, '${m.botCommand || ''}')" class="btn-primary w-full py-3 text-xs flex items-center justify-center gap-2">
-                            <i class="fab fa-telegram"></i> ${t('buyNow')} - $${m.price.toFixed(2)}
-                        </button>` 
-                        : 
-                        `<a href="${m.file}" ${m.isExternal ? 'target="_blank" rel="noopener noreferrer"' : 'download'} class="btn-primary w-full py-3 text-xs text-center flex items-center justify-center gap-2">
-                            <i class="fas fa-download"></i> ${m.isExternal ? t('download') : t('downloadPack')}
-                        </a>`
-                    }
-                    ${m.preview ? 
-                        `<button onclick="openPreviewModal('${m.title}', '${m.preview}')" class="w-full py-2.5 text-xs font-bold rounded-xl border border-gray-500 text-gray-300 hover:bg-white/10 transition flex items-center justify-center gap-2">
-                            <i class="fas fa-eye"></i> ${t('preview')}
-                        </button>` 
-                        : ''
-                    }
-                </div>
-            </div>
-        `).join('');
+        document.getElementById('miscGrid').innerHTML = productsData.misc.map(renderPackCard).join('');
     }
 
     function sortPacks(sortType) {
@@ -1249,54 +1249,7 @@
             sortedData = sortedData.filter(m => m.price).sort((a, b) => b.price - a.price);
         }
 
-        document.getElementById('miscGrid').innerHTML = sortedData.map(m => `
-            <div class="app-card p-6 flex flex-col justify-between">
-                <div>
-                    <div class="flex items-center justify-between gap-2 mb-3">
-                        ${m.price ? 
-                            `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-mcGold/20 text-mcGold flex items-center gap-1"><i class="fas fa-tag text-[8px]"></i> $${m.price.toFixed(2)}</span>` 
-                            : 
-                            `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-blue-500/20 text-blue-400 flex items-center gap-1"><i class="fas fa-save text-[8px]"></i> ${m.size}</span>`
-                        }
-                    </div>
-                    
-                    <div class="w-full h-36 bg-black rounded-xl mb-4 flex items-center justify-center border border-white/5 overflow-hidden relative group">
-                        ${m.image ? `<img src="${m.image}" alt="${m.title}" class="h-full object-contain" onerror="this.src='https://placehold.co/300x180/111827/f59e0b?text=App+Image'">` : `<i class="fas fa-file-archive text-amber-500 text-4xl"></i>`}
-                        
-                        ${m.preview ? `
-                            <div class="absolute inset-0 bg-black/40 flex items-center justify-center md:opacity-0 md:group-hover:opacity-100 transition-opacity cursor-pointer" onclick="openPreviewModal('${m.title}', '${m.preview}')">
-                                <div class="bg-white text-black rounded-full w-12 h-12 flex items-center justify-center shadow-lg">
-                                    <i class="fas fa-play ml-1 text-lg"></i>
-                                </div>
-                            </div>
-                        ` : ''}
-                    </div>
-
-                    <h3 class="font-bold text-sm text-white mb-3">${m.title}</h3>
-                    <ul class="space-y-2 mb-6 text-xs text-gray-300">
-                        ${m.features ? m.features.map(f => `<li><i class="fas fa-check-circle text-emerald-400 mr-1"></i> ${f}</li>`).join('') : ''}
-                    </ul>
-                </div>
-                
-                <div class="flex flex-col gap-2">
-                    ${m.price ? 
-                        `<button onclick="buyPackTelegram('${m.title}', ${m.price}, '${m.botCommand || ''}')" class="btn-primary w-full py-3 text-xs flex items-center justify-center gap-2">
-                            <i class="fab fa-telegram"></i> ${t('buyNow')} - $${m.price.toFixed(2)}
-                        </button>` 
-                        : 
-                        `<a href="${m.file}" ${m.isExternal ? 'target="_blank" rel="noopener noreferrer"' : 'download'} class="btn-primary w-full py-3 text-xs text-center flex items-center justify-center gap-2">
-                            <i class="fas fa-download"></i> ${m.isExternal ? t('download') : t('downloadPack')}
-                        </a>`
-                    }
-                    ${m.preview ? 
-                        `<button onclick="openPreviewModal('${m.title}', '${m.preview}')" class="w-full py-2.5 text-xs font-bold rounded-xl border border-gray-500 text-gray-300 hover:bg-white/10 transition flex items-center justify-center gap-2">
-                            <i class="fas fa-eye"></i> ${t('preview')}
-                        </button>` 
-                        : ''
-                    }
-                </div>
-            </div>
-        `).join('');
+        document.getElementById('miscGrid').innerHTML = sortedData.map(renderPackCard).join('');
     }
 
     function openPreviewModal(title, previewUrl) {
@@ -1323,7 +1276,7 @@
             
             mediaHTML = `<iframe src="${embedUrl}?autoplay=1" class="w-full h-full border-0" allow="autoplay; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
         } else if (previewUrl.endsWith('.mp4') || previewUrl.endsWith('.webm')) {
-            mediaHTML = `<video src="${previewUrl}" autoplay controls class="w-full h-full object-contain"></video>`;
+            mediaHTML = `<video src="${previewUrl}" autoplay playsinline controls class="w-full h-full object-contain"></video>`;
         } else {
             mediaHTML = `<img src="${previewUrl}" class="w-full h-full object-contain">`;
         }
@@ -1476,7 +1429,7 @@
 
     function handleSearch(query) {
         const q = query.toLowerCase().trim();
-        document.querySelectorAll('.app-card').forEach(card => {
+        document.querySelectorAll('#allGrid > .app-card, #accountsGrid > .app-card, #capesGrid > .app-card, #miscGrid > .app-card').forEach(card => {
             const text = card.textContent.toLowerCase();
             card.style.display = q === '' || text.includes(q) ? '' : 'none';
         });
